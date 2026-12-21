@@ -13,6 +13,7 @@ application security and penetration testing.
 ### [Password Strength Analyzer](https://github.com/prathmeshransing-beep/password-strength-analyzer)
 
 A web page that rates a password as you type it and explains how to improve it.
+**[Try the live demo](https://prathmeshransing-beep.github.io/password-strength-analyzer/)**
 
 | | |
 | --- | --- |
