@@ -17,7 +17,7 @@ A web page that rates a password as you type it and explains how to improve it.
 
 | | |
 | --- | --- |
-| **What it checks** | Length, mix of characters, repeated characters and common passwords |
+| **What it checks** | Length, mix of characters, repeats, common words, years, and sequences such as `123` or `qwerty` |
 | **What it gives you** | A strength rating, specific suggestions and stronger alternatives |
 | **Privacy** | Runs entirely in the browser and sends nothing to a server |
 | **Built with** | HTML, CSS and JavaScript, with no frameworks |
